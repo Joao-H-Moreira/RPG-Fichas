@@ -1,0 +1,5 @@
+{
+  "name": "Ficha de RPG",
+  "description": "Uma ficha de personagem interativa para D&D 5e com geração de histórias e retratos impulsionada por IA (Gemini).",
+  "requestFramePermissions": []
+}
